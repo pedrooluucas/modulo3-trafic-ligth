@@ -74,3 +74,24 @@ button:hover {
 .light-off {
     background-color: #3f3f3f;
 }
+
+@media (max-width: 420px) {
+    .container {
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .traffic-light {
+        width: 80px;
+    }
+
+    .light {
+        width: 40px;
+        height: 40px;
+    }
+
+    button {
+        font-size: 1rem;
+        padding: 12px;
+    }
+}
